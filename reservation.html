@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Reservation</title>
+
+</head>
+<body>
+
+<header>
+    <h2>FANTASTIC <span>HOTEL MANAGEMENT SYSTEM</span></h2>
+
+    <nav class="navbar">
+        <a href="home page.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="room.html">Room</a>
+        <a href="contact (2).html">Contact Us</a>
+        <a href="reservation.html">Reservation</a>
+    </nav>
+</header>
+
+<h2 class="title">RESERVATION</h2>
+
+<section class="reservation">
+
+    <div class="box">
+        <h3>PERSONAL INFORMATION</h3>
+
+        <label>Title</label>
+        <select></select>
+
+        <label>First Name</label>
+        <input type="text">
+
+        <label>Last Name</label>
+        <input type="text">
+
+        <label>Email</label>
+        <input type="email">
+
+        <label>Nationality</label>
+        <div class="radio">
+            <input type="radio" name="nation"> Rwanda
+            <input type="radio" name="nation"> Not
+        </div>
+
+        <label>Passport Country</label>
+        <select></select>
+
+        <label>Phone Number</label>
+        <input type="text">
+    </div>
+
+    <div class="box">
+        <h3>RESERVATION INFORMATION</h3>
+
+        <label>Type of Room</label>
+        <select></select>
+
+        <label>Bedding Type</label>
+        <select></select>
+
+        <label>No of Rooms</label>
+        <input type="number">
+
+        <label>Meal Type</label>
+        <select></select>
+
+        <label>Check-In</label>
+        <input type="date">
+
+        <label>Check-Out</label>
+        <input type="date">
+    </div>
+
+</section>
+
+<div class="bottom">
+    <label>Payment Mode</label><input type="mode"><select></select>
+    <br><br>
+ <a href="sub.html"><button style="background-color: #2e2bd1;height: 50px; width: 150px; font-size: larger; color: white;">submit</button></a>
+</div>
+<footer>
+    <div class="footer-content">
+        <h3>FANTASTIC<span></span> HOTEL MANAGEMENT SYSTEM</h3>
+        <p>Kigali,kicukiro,nyanza, Rwanda</p>
+        <p>Email: fantastichotel@gmail.com</p>
+        <p>Phone: +250 738013959</p>
+
+        <div class="socials">
+            <a href="https://wa.me/250738013959">&gt;WhatsApp</a>
+
+<a href="https://instagram.com/username">&gt;Instagram</a>
+        </div>
+
+        <p class="copy">
+            © 2026 fantastic hotel is your happy 
+        </p>
+</body>
+</html>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f2f2f2;
+}
+
+header {
+    background: #0b1f4b;
+    color: white;
+    text-align:left;
+    padding: 15px;
+
+}
+
+header span {
+    color: orange;
+}
+
+.navbar a {
+      text-align: center;
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    position: relative;
+  
+}
+
+.navbar a {
+      text-align: center;
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    cursor: pointer;
+
+}
+
+.navbar a:hover{
+    background:orange;
+}
+
+.title {
+    margin: 20px;
+    text-align: center;
+}
+
+.reservation {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+.box {
+    background:white;
+    padding: 20px;
+    border: 2px solid orange;
+    border-radius: 25px;
+    width: 270px;
+}
+
+.box h3 {
+    background: #0b1f4b;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.box label {
+    display: block;
+    margin-top: 10px;
+}
+
+.box input,
+.box select {
+    width: 70%;
+    padding: 5px;
+    margin-top: 5px;
+}
+
+.radio {
+    margin-top: 5px;
+}
+
+.bottom {
+    text-align: center;
+    margin: 20px;
+}
+
+button {
+    background: #0b1f4b;
+    color: white;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 5px;
+}
+button:hover{
+    background: green;
+}
+footer{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:20px 10px;
+    margin-top:0;
+}
+.footer-content h3{
+    background: orange;
+    margin-bottom:10px;
+    font-size:22px;
+}
+
+.footer-content p{
+    margin:5px 0;
+    font-size:14px;
+}
+
+.socials{
+    margin-top:10px;
+}
+
+.socials a{
+    color:green;
+    text-decoration:none;
+    margin:0 10px;
+    transition:0.3s;
+    font-size:15px;
+}
+
+.socials a:hover{
+    color:red;
+}
+
+.copy{
+    margin-top:15px;
+    font-size:13px;
+    background-color: purple;
+}
+</style>
+

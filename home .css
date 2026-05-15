@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Home Page</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f4f4f4;
+}
+
+header{
+background:black;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+color:white;
+font-size:28px;
+font-weight:bold;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-size:18px;
+}
+
+nav a:hover{
+color:red;
+}
+
+.home{
+height:90vh;
+background:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.content{
+background:rgba(0,0,0,0.5);
+padding:40px;
+border-radius:15px;
+color:white;
+}
+
+.content h1{
+font-size:50px;
+margin-bottom:15px;
+}
+
+.content p{
+font-size:20px;
+margin-bottom:20px;
+}
+
+.btn{
+padding:12px 25px;
+background:red;
+color:white;
+text-decoration:none;
+border-radius:8px;
+}
+
+.btn:hover{
+background:white;
+color:red;
+}
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+
+<div class="logo">Santiago Smart</div>
+
+<nav>
+<a href="home.html">Home</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section class="home">
+
+<div class="content">
+
+<h1>Welcome To My Website</h1>
+
+<p>This is my beautiful website</p>
+
+<a href="gallery.html" class="btn">Learn More</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Santiago Smart. All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>
